@@ -135,10 +135,10 @@ resources/js/
 
 ## 🗺️ Roadmap
 
-- [x] Modelagem de dados (pedidos, histórico de rota)
-- [x] API de recebimento de localização com throttle de histórico
-- [x] Broadcasting em tempo real via Laravel Reverb
-- [x] Mapa com marker dinâmico (Google Maps)
+- [ ] Modelagem de dados (pedidos, histórico de rota)
+- [ ] API de recebimento de localização com throttle de histórico
+- [ ] Broadcasting em tempo real via Laravel Reverb
+- [ ] Mapa com marker dinâmico (Google Maps)
 - [ ] Cálculo de ETA
 - [ ] Geofencing (aviso de proximidade do destino)
 - [ ] Perfis distintos para cliente e entregador
